@@ -1,0 +1,19 @@
+{
+    "id": "dmsSysmon",
+    "name": "Sysmon",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-sysmon",
+    "author": "Matnazar Matnazarov",
+    "description": "CPU, temperature, memory, GPU and disk in one compact bar pill, with a graphs panel and DMS's process manager on click.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-sysmon/raw/main/docs/panel.png"
+}
