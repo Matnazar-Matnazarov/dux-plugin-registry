@@ -1,0 +1,19 @@
+{
+    "id": "dmsNetmon",
+    "name": "Netmon",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-netmon",
+    "author": "Matnazar Matnazarov",
+    "description": "Network speed and data-usage widget with a live graph, 30-day history, per-app totals and a Rust accounting daemon.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-netmon/raw/main/docs/popout-history.png"
+}
