@@ -1,0 +1,21 @@
+{
+    "id": "dmsWarp",
+    "name": "WARP",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "network",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-warp",
+    "author": "Matnazar Matnazarov",
+    "description": "Cloudflare WARP in the bar: one-click connect, live status, modes and 1.1.1.1 for Families.",
+    "dependencies": [
+        "warp-cli"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-warp/raw/main/docs/panel.png"
+}
