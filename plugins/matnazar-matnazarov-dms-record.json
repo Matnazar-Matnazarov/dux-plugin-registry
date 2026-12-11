@@ -1,0 +1,22 @@
+{
+    "id": "dmsRecord",
+    "name": "Record",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-record",
+    "author": "Matnazar Matnazarov",
+    "description": "Screen recorder in the bar with region or full screen, system sound, microphone or both with separate volumes, and a live timer. Uses wf-recorder.",
+    "dependencies": [
+        "wf-recorder",
+        "ffmpeg"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-record/raw/main/docs/popout.png"
+}
