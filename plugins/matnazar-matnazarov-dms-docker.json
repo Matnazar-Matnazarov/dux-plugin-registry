@@ -1,0 +1,21 @@
+{
+    "id": "dmsDocker",
+    "name": "Docker",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "system",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-docker",
+    "author": "Matnazar Matnazarov",
+    "description": "Docker containers and compose projects in the bar, live over the engine socket, with per-container CPU and memory.",
+    "dependencies": [
+        "docker"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-docker/raw/main/docs/panel.png"
+}
