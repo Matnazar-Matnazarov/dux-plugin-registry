@@ -1,0 +1,19 @@
+{
+    "id": "dmsEmoji",
+    "name": "Emoji",
+    "capabilities": [
+        "launcher"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-emoji",
+    "author": "Matnazar Matnazarov",
+    "description": "Search emoji, accented letters and symbols in the launcher. Unicode 18 data, recents and a preferred skin tone.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-emoji/raw/main/docs/launcher.png"
+}
