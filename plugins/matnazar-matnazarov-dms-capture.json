@@ -1,0 +1,23 @@
+{
+    "id": "dmsCapture",
+    "name": "Capture",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "utilities",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-capture",
+    "author": "Matnazar Matnazarov",
+    "description": "Screenshots from the bar: region, window, screen, scrolling and fixed-size captures, a delay timer and recent captures. Built on dms screenshot.",
+    "dependencies": [
+        "slurp",
+        "grim",
+        "wl-clipboard"
+    ],
+    "compositors": [
+        "niri"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-capture/raw/main/docs/popout.png"
+}
