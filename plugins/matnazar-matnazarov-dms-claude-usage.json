@@ -1,0 +1,21 @@
+{
+    "id": "dmsClaudeUsage",
+    "name": "Claude Limits",
+    "capabilities": [
+        "dankbar-widget"
+    ],
+    "category": "monitoring",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-claude-usage",
+    "author": "Matnazar Matnazarov",
+    "description": "Claude Code plan limits in the bar with reset times and pace, plus local token counts and API-equivalent cost.",
+    "dependencies": [
+        "curl"
+    ],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-claude-usage/raw/main/docs/panel.png"
+}
