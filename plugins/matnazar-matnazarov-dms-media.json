@@ -1,0 +1,21 @@
+{
+    "id": "dmsMedia",
+    "name": "Now Playing",
+    "capabilities": [
+        "desktop-widget",
+        "media-player",
+        "mpris"
+    ],
+    "category": "media",
+    "repo": "https://github.com/Matnazar-Matnazarov/dms-media",
+    "author": "Matnazar Matnazarov",
+    "description": "Desktop media card for any MPRIS player: cover art, scrolling title, seekbar, shuffle and repeat, scroll for volume. Hides itself when nothing plays.",
+    "dependencies": [],
+    "compositors": [
+        "any"
+    ],
+    "distro": [
+        "any"
+    ],
+    "screenshot": "https://github.com/Matnazar-Matnazarov/dms-media/raw/main/docs/card.png"
+}
