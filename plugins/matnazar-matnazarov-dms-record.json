@@ -10,7 +10,8 @@
     "description": "Screen recorder in the bar with region or full screen, system sound, microphone or both with separate volumes, and a live timer. Uses wf-recorder.",
     "dependencies": [
         "wf-recorder",
-        "ffmpeg"
+        "ffmpeg",
+        "slurp"
     ],
     "compositors": [
         "niri"
