@@ -10,7 +10,7 @@
     "description": "Screenshots from the bar: region, window, screen, scrolling and fixed-size captures, a delay timer and recent captures. Built on dms screenshot.",
     "dependencies": [
         "slurp",
-        "grim",
+        "grim"
     ],
     "compositors": [
         "niri"
