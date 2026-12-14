@@ -11,7 +11,6 @@
     "dependencies": [
         "slurp",
         "grim",
-        "wl-clipboard"
     ],
     "compositors": [
         "niri"
